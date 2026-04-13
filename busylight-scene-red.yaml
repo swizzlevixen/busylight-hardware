@@ -1,0 +1,27 @@
+id: "1762181861985"
+name: RED - Office Busy Light
+entities:
+  light.esphome_web_95d754_mark_busy_light:
+    effect_list:
+      - None
+      - Rainbow
+    supported_color_modes:
+      - rgb
+    effect: None
+    color_mode: rgb
+    brightness: 128
+    hs_color:
+      - 352
+      - 100
+    rgb_color:
+      - 255
+      - 0
+      - 34
+    xy_color:
+      - 0.689
+      - 0.294
+    friendly_name: Busy Light Controller Busy Light
+    supported_features: 44
+    state: "on"
+icon: mdi:alarm-light
+metadata: {}
